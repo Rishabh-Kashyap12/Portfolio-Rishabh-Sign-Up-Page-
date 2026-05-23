@@ -1,0 +1,374 @@
+/* GOOGLE FONT IMPORT
+   PURPOSE:
+   Stylish modern font use karne ke liye */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* UNIVERSAL SELECTOR
+   PURPOSE:
+   Default browser spacing remove karne k liye */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body */
+body {
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* =========================================================
+   MAIN CONTAINER
+   PURPOSE:
+   Left + Right section ko side by side show karna
+========================================================= */
+.container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* =========================================================
+   HERO SECTION
+   PURPOSE:
+   Anime background show karna
+========================================================= */
+.hero-section {
+  /* Left side width */
+  width: 65%;
+
+  /* Full height */
+  height: 100vh;
+
+  /* IMPORTANT:
+       Yaha apni anime image lagani hai
+    */
+  background: url("animebackg.jpg.png") center center/cover no-repeat;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  padding-left: 80px;
+}
+
+/* =========================================================
+   OVERLAY
+   PURPOSE:
+   Background image ko dark banana taaki text visible rahe
+========================================================= */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 50%;
+
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 2),
+    rgba(90, 0, 120, 0.4)
+  );
+}
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+}
+
+/* Main Heading */
+.hero-content h1 {
+  font-size: 4rem;
+
+  color: white;
+
+  line-height: 1.2;
+
+  margin-bottom: 20px;
+
+  font-weight: 700;
+
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* Paragraph */
+.hero-content p {
+  color: #ddd;
+
+  font-size: 1rem;
+
+  line-height: 1.8;
+}
+
+/* =========================================================
+   SIGNUP SECTION
+========================================================= */
+.signup-section {
+  width: 35%;
+
+  height: 100vh;
+
+  /* Transparent Dark Glass Effect */
+  background: rgba(38, 29, 38, 0.8);
+
+  backdrop-filter: blur(12px);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+/* =========================================================
+   FORM BOX
+========================================================= */
+.form-box {
+  width: 80%;
+}
+
+/* CREATE ACCOUNT */
+.form-box h2 {
+  color: white;
+
+  text-align: center;
+
+  margin-bottom: 40px;
+
+  font-size: 2rem;
+
+  letter-spacing: 2px;
+}
+
+/* =========================================================
+   INPUT BOX
+========================================================= */
+.input-box {
+  position: relative;
+
+  margin-bottom: 30px;
+}
+
+/* Input Field */
+.input-box input {
+  width: 100%;
+
+  padding: 15px;
+
+  background: transparent;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  border-radius: 10px;
+
+  outline: none;
+
+  color: white;
+
+  font-size: 1rem;
+}
+
+/* Label */
+.input-box label {
+  position: absolute;
+
+  top: 50%;
+
+  left: 15px;
+
+  transform: translateY(-50%);
+
+  color: #bbb;
+
+  pointer-events: none;
+
+  transition: 0.3s;
+}
+
+/* Floating Label Animation */
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+  top: -10px;
+
+  left: 10px;
+
+  background: black;
+
+  padding: 0 8px;
+
+  font-size: 0.8rem;
+
+  color: #4da6ff;
+}
+
+/* =========================================================
+   SIGNUP BUTTON
+========================================================= */
+.signup-btn {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #0077ff;
+
+  color: white;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.signup-btn:hover {
+  background: #005ad1;
+
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+.divider {
+  text-align: center;
+
+  margin: 25px 0;
+
+  color: #aaa;
+}
+
+/* =========================================================
+   SOCIAL LOGIN SECTION
+========================================================= */
+.social-login {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+/* Social Buttons */
+.social-btn {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+}
+
+/* Hover */
+.social-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   LOGIN TEXT
+========================================================= */
+.login-text {
+  text-align: center;
+
+  color: #aaa;
+
+  margin-top: 25px;
+}
+
+/* Login Link */
+.login-text a {
+  color: #4da6ff;
+
+  text-decoration: none;
+
+  font-weight: 600;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   PURPOSE:
+   Mobile devices me proper layout
+========================================================= */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .hero-section {
+    width: 100%;
+
+    height: 40vh;
+
+    padding: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .signup-section {
+    width: 100%;
+
+    height: 60vh;
+  }
+}
+
+.overlay:hover {
+  height: 10000px;
+  transition-duration: 5s;
+}
+
+.copyright {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+}
+
+.overlay {
+  animation: float 2s ease-in-out infinite;
+}
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(50px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
